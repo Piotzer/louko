@@ -34,8 +34,8 @@ for i in range(1,5):
 E=html.escape
 CSS='''<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="{r}style.css">'''
 def page(title,desc,body,r=''):
-    nav=f'''<header class="top"><a class="logo" href="{r}index.html">Louko</a><nav><a href="{r}galerie.html">Galerie</a><a href="{r}oeuvres/calanque-verte.html">Processus</a><a href="{r}a-propos.html">À propos</a><a href="{r}index.html#contact">Contact</a><a class="ig" href="https://www.instagram.com/">Instagram</a></nav></header>'''
-    foot='<footer><span>© Louko · tous les dessins sont protégés, reproduction interdite sans accord</span><span><a href="https://www.instagram.com/">Instagram</a> · <a href="https://www.tiktok.com/">TikTok</a> · <a href="'+r+'mentions-legales.html">Mentions légales</a></span></footer>'
+    nav=f'''<header class="top"><a class="logo" href="{r}index.html">Louko</a><nav><a href="{r}galerie.html">Galerie</a><a href="{r}oeuvres/calanque-verte.html">Processus</a><a href="{r}a-propos.html">À propos</a><a href="{r}index.html#contact">Contact</a><a class="ig" href="https://www.instagram.com/louko.fr/">Instagram</a></nav></header>'''
+    foot='<footer><span>© Louko · tous les dessins sont protégés, reproduction interdite sans accord</span><span><a href="https://www.instagram.com/louko.fr/">Instagram</a> · <a href="'+r+'mentions-legales.html">Mentions légales</a></span></footer>'
     return f'<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(title)}</title><meta name="description" content="{E(desc)}">{CSS.format(r=r)}</head><body>{nav}<main>{body}</main>{foot}</body></html>'
 def card(w,r=''):
     f,slug,t,y,tag,_=w
@@ -61,6 +61,6 @@ for i,w in enumerate(W):
     open(f'{OUT}/oeuvres/{slug}.html','w').write(page(f'{t} · Louko',short,body,'../'))
 apropos='<section class="wrap narrow"><h1>À propos de Louko</h1><p>Texte à écrire avec Louko : ce qui l’attire dans la montagne et la Méditerranée, ses crayons, depuis quand elle dessine.</p></section>'
 open(OUT+'/a-propos.html','w').write(page('À propos · Louko','Qui est Louko.',apropos))
-ml='<section class="wrap narrow"><h1>Mentions légales</h1><p>Éditeur du site : Louko. Contact : <a href="mailto:louko@louko.fr">louko@louko.fr</a>.</p><p>Hébergeur : GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p><p>Tous les dessins reproduits sur ce site sont la propriété de leur autrice. Toute reproduction est interdite sans accord écrit.</p></section>'
+ml='<section class="wrap narrow"><h1>Mentions légales</h1><p><strong>Éditeur</strong> : Louko, site personnel d’artiste. Contact : <a href="mailto:louko@louko.fr">louko@louko.fr</a>.</p><p><strong>Hébergeur</strong> : GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p><p><strong>Cookies</strong> : ce site ne dépose aucun cookie et ne collecte aucune donnée personnelle.</p><p><strong>Droits</strong> : tous les dessins reproduits ici appartiennent à Louko. Toute reproduction est interdite sans son accord écrit.</p></section>'
 open(OUT+'/mentions-legales.html','w').write(page('Mentions légales · Louko','Mentions légales du site Louko.',ml))
 open(OUT+'/style.css','w').write(open('/home/user/louko/gen/style.css').read())
