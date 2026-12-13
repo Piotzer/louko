@@ -32,7 +32,7 @@ for f,slug,*_ in W:
 for i in range(1,5):
     Image.open(f'{PROC}/etape-{i}-feuille.jpg').save(f'{OUT}/img/etapes/etape-{i}-feuille.jpg',quality=88)  # photos recadrées (source/etapes)
 E=html.escape
-CSS='''<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="{r}style.css">'''
+CSS='''<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="{r}style.css?v=3">'''
 def page(title,desc,body,r=''):
     nav=f'''<header class="top"><a class="logo" href="{r}index.html">Louko</a><nav><a href="{r}galerie.html">Galerie</a><a href="{r}oeuvres/calanque-verte.html">Processus</a><a href="{r}a-propos.html">À propos</a><a href="{r}index.html#contact">Contact</a><a class="ig" href="https://www.instagram.com/louko.fr/">Instagram</a></nav></header>'''
     foot='<footer><span>© Louko · tous les dessins sont protégés, reproduction interdite sans accord</span><span><a href="https://www.instagram.com/louko.fr/">Instagram</a> · <a href="'+r+'mentions-legales.html">Mentions légales</a></span></footer>'
