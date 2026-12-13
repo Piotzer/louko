@@ -30,7 +30,7 @@ for f,slug,*_ in W:
     a=im.copy(); a.thumbnail((1600,1600)); a.save(f'{OUT}/img/oeuvres/{slug}.jpg',quality=82,optimize=True,progressive=True)
     b=im.copy(); b.thumbnail((640,640)); b.save(f'{OUT}/img/oeuvres/{slug}-petit.jpg',quality=80,optimize=True,progressive=True)
 for i in range(1,5):
-    Image.open(f'{PROC}/p{i}.jpg').save(f'{OUT}/img/etapes/etape-{i}.jpg',quality=85)
+    Image.open(f'{PROC}/etape-{i}-feuille.jpg').save(f'{OUT}/img/etapes/etape-{i}-feuille.jpg',quality=88)  # photos recadrées (source/etapes)
 E=html.escape
 CSS='''<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="{r}style.css">'''
 def page(title,desc,body,r=''):
@@ -40,7 +40,7 @@ def page(title,desc,body,r=''):
 def card(w,r=''):
     f,slug,t,y,tag,_=w
     return f'<a class="card" data-tag="{tag}" href="{r}oeuvres/{slug}.html"><img loading="lazy" src="{r}img/oeuvres/{slug}-petit.jpg" alt="{E(t)}"><span class="t">{E(t)}</span><span class="m">Crayons de couleur · {y}</span></a>'
-STEPS=[('etape-1','20 juillet · le tracé léger'),('etape-2','20 juillet · ciel et premiers pins'),('etape-3','28 juillet · la falaise prend forme'),('etape-4','28 juillet · le torrent bleu')]
+STEPS=[('etape-1-feuille','20 juillet · le tracé léger'),('etape-2-feuille','20 juillet · ciel et premiers pins'),('etape-3-feuille','28 juillet · la falaise prend forme'),('etape-4-feuille','28 juillet · le torrent bleu')]
 latest=[W[i] for i in (0,4,7,12,8,9,5,3)]
 home=f'''<section class="hero"><img src="img/oeuvres/falaise-bleue.jpg" alt="Falaise bleue au-dessus d'une mer turquoise, ciel rose"><div><h1>Montagnes, mer et pins, dessinés à la main</h1><p>Louko dessine des paysages aux couleurs franches : neige bleue, ciels roses, calanques et pins parasols.</p><p class="btns"><a class="btn" href="galerie.html">Voir la galerie</a><a class="btn alt" href="oeuvres/calanque-verte.html">Comment naît un dessin</a></p></div></section>
 <section class="wrap"><div class="row"><h2>Dernières œuvres</h2><a href="galerie.html">Toute la galerie</a></div><div class="grid">{''.join(card(w) for w in latest)}</div></section>
