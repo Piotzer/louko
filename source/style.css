@@ -30,3 +30,9 @@ dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 20px;font-size:15p
 .nav2{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:15px;margin-top:28px}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:28px max(5vw,16px);font-size:14px;color:var(--grey);border-top:1px solid var(--line)}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+
+.carnet{padding-top:10px;padding-bottom:40px}.carnet p{max-width:60ch}
+.carnet-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.carnet-grid figure{margin:0}.carnet-grid img{width:100%;display:block;border-radius:4px}
+.carnet-grid figcaption{font-size:14px;margin-top:8px}
+.blue .more{margin-top:18px}.blue .more a{color:#fff;text-decoration:underline}
