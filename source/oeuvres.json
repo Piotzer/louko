@@ -1,0 +1,162 @@
+[
+ {
+  "slug": "calanque-verte",
+  "titre": "La calanque verte",
+  "annee": "2023",
+  "categorie": "mer",
+  "phrase": "Des pins ébouriffés encadrent une calanque, chaque aiguille posée au crayon, trait après trait.",
+  "source": "20230728_175349.jpg"
+ },
+ {
+  "slug": "falaise-bleue",
+  "titre": "Falaise bleue, ciel rose",
+  "annee": "2023",
+  "categorie": "mer",
+  "phrase": "Une falaise taillée en facettes bleues plonge dans une mer turquoise.",
+  "source": "20230323_100159.jpg"
+ },
+ {
+  "slug": "piste-bleue",
+  "titre": "La piste bleue",
+  "annee": "2022",
+  "categorie": "montagne",
+  "phrase": "Un sommet enneigé sous un ciel bleu nuit, et les skieurs comme des points.",
+  "source": "20220323_211631.jpg"
+ },
+ {
+  "slug": "pin-et-chat",
+  "titre": "Le pin et le chat",
+  "annee": "2023",
+  "categorie": "arbres",
+  "phrase": "Un pin sous un ciel rose, un chat noir qui veille sur le muret.",
+  "source": "20230323_100113.jpg"
+ },
+ {
+  "slug": "jardin-fleuri",
+  "titre": "Le jardin fleuri",
+  "annee": "2025",
+  "categorie": "arbres",
+  "phrase": "Un chemin dallé sous un laurier en fleurs.",
+  "source": "20250304_121826.jpg"
+ },
+ {
+  "slug": "chalet-sous-la-lune",
+  "titre": "Le chalet sous la lune",
+  "annee": "2023",
+  "categorie": "montagne",
+  "phrase": "Un petit chalet rouge dans la neige bleue, une lune pâle derrière la crête.",
+  "source": "20230404_151816.jpg"
+ },
+ {
+  "slug": "pin-parasol",
+  "titre": "Le pin parasol",
+  "annee": "2023",
+  "categorie": "arbres",
+  "phrase": "Un pin parasol seul sur une plage dorée.",
+  "source": "20230405_114238.jpg"
+ },
+ {
+  "slug": "falaise-rose",
+  "titre": "Falaise rose",
+  "annee": "2023",
+  "categorie": "mer",
+  "phrase": "Une falaise rose couverte de verdure au-dessus des rochers noirs.",
+  "source": "20231123_165826.jpg"
+ },
+ {
+  "slug": "chapelle-sous-les-dents",
+  "titre": "La chapelle sous les dents",
+  "annee": "2023",
+  "categorie": "montagne",
+  "phrase": "Une chapelle blanche au pied de grandes dents de roche dorée.",
+  "source": "20230323_100135.jpg"
+ },
+ {
+  "slug": "pintade",
+  "titre": "La pintade",
+  "annee": "2023",
+  "categorie": "animaux",
+  "phrase": "Une pintade tachetée dans un médaillon vert sombre.",
+  "source": "20230405_115401.jpg"
+ },
+ {
+  "slug": "lac-au-couchant",
+  "titre": "Le lac au couchant",
+  "annee": "2023",
+  "categorie": "montagne",
+  "phrase": "Un lac turquoise, des galets bleus et un ciel rose.",
+  "source": "20230404_152043.jpg"
+ },
+ {
+  "slug": "pins-dans-le-vent",
+  "titre": "Pins dans le vent",
+  "annee": "2023",
+  "categorie": "arbres",
+  "phrase": "Des pins couchés par le vent au bord d’un lac.",
+  "source": "20231023_084243.jpg"
+ },
+ {
+  "slug": "pins-sur-la-cote",
+  "titre": "Pins sur la côte",
+  "annee": "2023",
+  "categorie": "mer",
+  "phrase": "Des pins accrochés à la pente au-dessus de la mer.",
+  "source": "20231026_171152.jpg"
+ },
+ {
+  "slug": "cirque-enneige",
+  "titre": "Le cirque enneigé",
+  "annee": "2023",
+  "categorie": "montagne",
+  "phrase": "Un cirque de montagnes enneigées sous un ciel profond.",
+  "source": "20231110_134539.jpg"
+ },
+ {
+  "slug": "plateau-blanc",
+  "titre": "Le plateau blanc",
+  "annee": "2023",
+  "categorie": "montagne",
+  "phrase": "Un plateau enneigé où la lumière glisse.",
+  "source": "20231023_084514.jpg"
+ },
+ {
+  "slug": "cretes-en-hiver",
+  "titre": "Crêtes en hiver",
+  "annee": "2024",
+  "categorie": "montagne",
+  "phrase": "Des crêtes rocheuses qui sortent de la neige.",
+  "source": "IMG-20240601-WA0007.jpg"
+ },
+ {
+  "slug": "chat-sur-le-mur",
+  "titre": "Le chat sur le mur",
+  "annee": "2023",
+  "categorie": "animaux",
+  "phrase": "Un chat noir en équilibre sur un mur vert.",
+  "source": "IMG-20231223-WA0000.jpg"
+ },
+ {
+  "slug": "sommet-bleu",
+  "titre": "Sommet bleu",
+  "annee": "2023",
+  "categorie": "montagne",
+  "phrase": "Un sommet bleu et blanc, encadré.",
+  "source": "20231231_161500.jpg"
+ },
+ {
+  "slug": "la-chapelle",
+  "titre": "La chapelle",
+  "annee": "2025",
+  "categorie": "montagne",
+  "phrase": "Une chapelle de pierre au soleil, encadrée.",
+  "source": "20250923_192714.jpg"
+ },
+ {
+  "slug": "petit-pin",
+  "titre": "Petit pin",
+  "annee": "2024",
+  "categorie": "arbres",
+  "phrase": "Un petit pin sur une pelouse, encadré.",
+  "source": "20240924_211908.jpg"
+ }
+]
